@@ -1,6 +1,4 @@
-# TP final « Médiathèque » : réponses
-
-**Dépôt Git :** <https://gitlab.com/lynouchka/mediatheque>
+**Dépôt Git :** <https://github.com/lynouchka/mediatheque-react.git>
 
 ## Étape 0
 
